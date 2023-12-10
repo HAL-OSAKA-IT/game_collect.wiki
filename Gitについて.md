@@ -4,10 +4,10 @@ Gitはバージョン管理システム(VCS:Version Control System)と呼ばれ�
 
 ## バージョン管理とは？
 
-例えば`test`フォルダに`index.html`というファイルがあったとして  
+例えば`test/`フォルダに`index.html`というファイルがあったとして  
 ファイルを修正したいときに、**何もせずに変更してしまうと元の状態に戻したいときに困ります**。
 
-そのため、フォルダをコピーして`test1210`のように  
+そのため、フォルダをコピーして`test1210/`のように  
 日付をいれてバックアップを取って変更を加える方法があります。
 
 これが**バージョン管理**です！
@@ -16,7 +16,7 @@ Gitはバージョン管理システム(VCS:Version Control System)と呼ばれ�
 
 変更履歴を保存するだけであれば、日付フォルダでもなんとかなりそうです。
 
-でもGitには他にも便利な機能がいっぱいあります！  
+でもGitを使う理由は他にも便利な機能がいっぱいあるからです！  
 一部ご紹介します。
 
 ### commit(コミット)
@@ -41,13 +41,13 @@ Gitはバージョン管理システム(VCS:Version Control System)と呼ばれ�
 
 gitはローカルにあるファイルを
 
-- 作業ディレクトリ
+- **作業ディレクトリ**
   - 変更を加えた作業中のファイル群
-- ステージングエリア
+- **ステージングエリア**
   - 次のコミットに含めるファイル群
-- Gitディレクトリ
+- **Gitディレクトリ**
   - 変更が確定したファイル群
-  - コミットをした状態
+  - コミット完了した状態
 
 という3つの状態に分けて管理します。
 
@@ -57,7 +57,7 @@ gitはローカルにあるファイルを
 
 でも、同時にコミットしてしまうと1つのコミットに2つの変更内容が混ざってしまうし、1つ1つコミットすると作業が大変でコミットログも見づらくなってしまいます。
 
-その時には、まとめてコミットしたい内容をステージングエリアに一時的に保存しておけば、ファイルの入れ忘れを防げ、同じ変更内容の単位でそろえておくことができます。
+そんな時に、まとめてコミットしたい内容をステージングエリアに一時的に保存しておけば、ファイルの入れ忘れを防げ、同じ変更内容の単位でそろえておくことができます。
 
 実際のコミットの流れはここから
 
@@ -69,17 +69,33 @@ gitはローカルにあるファイルを
 
 ### リモートリポジトリのURLを取得
 
-- リポジトリのトップページに表示されている`Code`からURLをコピー  
-![repositories_url](https://github.com/HAL-OSAKA-IT/game_collect/assets/109594862/407f75f6-625c-47d4-a0aa-294a976e9924)
+リポジトリのトップページに表示されている`Code`からURLをコピー 
+ 
+<img src="https://github.com/HAL-OSAKA-IT/game_collect/assets/109594862/407f75f6-625c-47d4-a0aa-294a976e9924" width="600px">
 
 ### ソースツリーでクローン
 
-- ソースツリーでクローンを選んで`コピーしたURL`と`クローン先のディレクトリ`を入力
-![sourceTree_clone](https://github.com/HAL-OSAKA-IT/game_collect/assets/109594862/5a5aa286-6dd4-4bd1-ac1d-5c6145601a7b)
+ソースツリーでクローンを選んで`コピーしたURL`と`クローン先のディレクトリ`を入力
 
-- ソースツリー上でリポジトリが開けたら成功！
-![sourceTree_top](https://github.com/HAL-OSAKA-IT/game_collect/assets/109594862/43fc3775-76b5-45ca-a070-e1c555b4600a)
+<img src="https://github.com/HAL-OSAKA-IT/game_collect/assets/109594862/5a5aa286-6dd4-4bd1-ac1d-5c6145601a7b" width="600px">
+
+ソースツリー上でリポジトリが開けたら成功！
+
+<img src="https://github.com/HAL-OSAKA-IT/game_collect/assets/109594862/5680db95-6b41-429a-bf30-75406c8ff78d" width="600px">
 
 ## commit(コミット)の手順
 
+ソースツリーで**作業をしたブランチ**を選択して**ファイルステータス**を表示する
+
+<img src="https://github.com/HAL-OSAKA-IT/game_collect/assets/109594862/972956ba-0ddc-4eac-9e7a-bf8b196b5827" width="600px">
+
+<img src="https://github.com/HAL-OSAKA-IT/game_collect/assets/109594862/e3040f25-bfd4-4572-b49b-56b5239abc31" width="600px">
+
+ドラッグ&ドロップでステージングしたいファイルを移動させる
+
+<img src="https://github.com/HAL-OSAKA-IT/game_collect/assets/109594862/06389633-09ac-4991-967e-c1579aa3937a" width="600px">
+
+コメントを書いてコミット
+
+<img src="https://github.com/HAL-OSAKA-IT/game_collect/assets/109594862/6fcd2345-badd-4b72-89df-1457d457d2ec" width="600px">
 
