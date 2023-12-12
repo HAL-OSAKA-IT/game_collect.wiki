@@ -6,7 +6,7 @@ Web上で遊ぶことができるゲームの多くはJavascriptで制作され�
 ## 基本の記述
 
 ### index.html
-```html:index.html
+```html
 <!DOCTYPE html>
 <html lang="ja">
 <head>
