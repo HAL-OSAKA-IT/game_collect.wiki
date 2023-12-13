@@ -1,5 +1,9 @@
 # もくじ
 
-- [環境構築](https://github.com/HAL-OSAKA-IT/game_collect/wiki/%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)
-- [Gitについて](https://github.com/HAL-OSAKA-IT/game_collect/wiki/Git%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
-- [Webゲーム - Canvas API](https://github.com/HAL-OSAKA-IT/game_collect/wiki/Webゲーム)
+- **マニュアル**
+  - [環境構築](https://github.com/HAL-OSAKA-IT/game_collect/wiki/環境構築)
+  - [Gitの操作](https://github.com/HAL-OSAKA-IT/game_collect/wiki/Gitの操作)
+  - [Webゲーム - Canvas API](https://github.com/HAL-OSAKA-IT/game_collect/wiki/Webゲーム)
+- **基礎知識**
+  - [Gitについて](https://github.com/HAL-OSAKA-IT/game_collect/wiki/Gitについて)
+  - [開発手法](https://github.com/HAL-OSAKA-IT/game_collect/wiki/開発手法)
