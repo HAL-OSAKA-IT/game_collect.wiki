@@ -3,7 +3,7 @@
 
 ## 1. クローンの手順
 
-[クローンの説明はこちら](#1-cloneクローン)
+[クローンの説明はこちら](https://github.com/HAL-OSAKA-IT/game_collect/wiki/Gitについて#541-cloneクローン)
 
 ### 1.1. リモートリポジトリのURLを取得
 
@@ -23,7 +23,7 @@
 
 ## 2. コミットの手順
 
-[コミットの説明はこちら](#131-commitコミット)
+[コミットの説明はこちら](https://github.com/HAL-OSAKA-IT/game_collect/wiki/Gitについて#31-commitコミット)
 
 ソースツリーで**作業をしたブランチ**を選択して**ファイルステータス**を表示する
 
@@ -41,7 +41,7 @@
 
 ## 3. プッシュの手順
 
-[プッシュの説明はこちら](#2-pushプッシュ)
+[プッシュの説明はこちら](https://github.com/HAL-OSAKA-IT/game_collect/wiki/Gitについて#542-pushプッシュ)
 
 コミットが完了すると画像のような表示になると思います。
 
@@ -65,7 +65,7 @@
 
 ## 4. プルの手順
 
-[プルの説明はこちら](#3-pullプル)
+[プルの説明はこちら](https://github.com/HAL-OSAKA-IT/game_collect/wiki/Gitについて#543-pullプル)
 
 画面上部のプルをクリック
 
@@ -75,7 +75,7 @@
 
 ## 5. コンフリクトの解消手順
 
-[コンフリクトの説明はこちら]()
+[コンフリクトの説明はこちら](https://github.com/HAL-OSAKA-IT/game_collect/wiki/Gitについて#6-conflictコンフリクト)
 
 コンフリクトが発生するとこのようなエラーがでます。
 
