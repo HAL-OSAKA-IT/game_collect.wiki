@@ -164,6 +164,41 @@ A君とB君はこれをクローンして、それぞれが別の更新作業を
 
 今プロジェクトもそのように進めようと思いますので、コンフリクトが発生した時はここを見ながら落ち着いて解消作業を進めてください！
 
+### 解消作業
+
+A君の変更をコミット＋プッシュ、B君の変更をコミットした画面
+
+<img src="https://github.com/HAL-OSAKA-IT/game_collect/assets/109594862/b0636100-16f3-41d5-b668-b505a78029dc" width="700px">
+
+ここでB君の変更をプッシュするとこのようなエラーがでます。
+
+<img src="https://github.com/HAL-OSAKA-IT/game_collect/assets/109594862/f5bfc308-595b-4cda-8883-7400dc0bc0e2" width="700px">
+
+解消する時は一度この画面をとじてリモートリポジトリの最新の状態をプルしましょう。
+
+<img src="https://github.com/HAL-OSAKA-IT/game_collect/assets/109594862/331050aa-9bca-4a5b-bb0f-49335853070d" width="700px">
+
+するとこのような表示が出ると思います。
+
+<img src="https://github.com/HAL-OSAKA-IT/game_collect/assets/109594862/301b3776-87b2-4839-a31b-991ab3b4dee5" width="700px">
+
+この画面を閉じてエディター(VSCode)を開くとコンフリクトしたファイルがこのようになっています。
+
+<img src="https://github.com/HAL-OSAKA-IT/game_collect/assets/109594862/f50d58d0-c312-428c-b2dd-e0127e375c99" width="700px">
+
+右下の**マージエディターで解決**をクリックすると下の画面になります。  
+ここでどっちの変更を優先するのか、どちらも反映させるのかなどを選択します。
+
+今回の場合は両方を合わせた状態にしたいので両方適用させます。
+
+<img src="https://github.com/HAL-OSAKA-IT/game_collect/assets/109594862/388be822-0623-409f-ac18-f31aa7953d18" width="700px">
+
+下の部分を最終的になっててほしい状態に編集します。
+
+<img src="https://github.com/HAL-OSAKA-IT/game_collect/assets/109594862/a9d4107f-2d30-4ebf-ae21-1a0efb83eb79" width="700px">
+
+右下のマージの完了を押してコミット＋プッシュをし直すと完了です！
+
 ## branch(ブランチ)
 
 例えば、ヘッダーとサイドメニューを作りたいときに  
