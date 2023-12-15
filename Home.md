@@ -3,6 +3,7 @@
 - **マニュアル**
   - [環境構築](https://github.com/HAL-OSAKA-IT/game_collect/wiki/環境構築)
   - [Gitの操作](https://github.com/HAL-OSAKA-IT/game_collect/wiki/Gitの操作)
+  - [PHPの操作](https://github.com/HAL-OSAKA-IT/game_collect/wiki/PHPについて)
   - [Webゲーム - Canvas API](https://github.com/HAL-OSAKA-IT/game_collect/wiki/Webゲーム_概要)
   - [Webゲーム - チュートリアル](https://github.com/HAL-OSAKA-IT/game_collect/wiki/Webゲーム_チュートリアル)
 - **基礎知識**
