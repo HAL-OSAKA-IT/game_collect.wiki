@@ -282,7 +282,7 @@ GETとPOSTについて後日、詳細を追加します。
 
 ## セッション
 
-[セッションが必要な理由]()
+[セッションが必要な理由](https://github.com/HAL-OSAKA-IT/game_collect/wiki/セッションが必要な理由)
 
 ```php
 session_start();
